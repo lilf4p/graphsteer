@@ -13,7 +13,7 @@ GraphSteer is a plug-and-play, layout-free method that steers frozen text-to-vid
 
 ```bibtex
 @article{stoppani2026graphsteer,
-  title   = {GraphSteer: Scene-Graph Steering for Video Diffusion Models},
+  title   = {Scene-Graph Steering for Video Diffusion Models},
   author  = {Stoppani, Leonardo and Shenaj, Donald and Bacciu, Davide},
   journal = {arXiv preprint arXiv:2611.37241},
   year    = {2026}
